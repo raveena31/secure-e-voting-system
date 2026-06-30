@@ -12,6 +12,7 @@ __pycache__/
 # ===========================
 venv/
 .venv/
+.venv_new/
 env/
 
 # ===========================
@@ -58,7 +59,7 @@ Thumbs.db
 .mypy_cache/
 
 # ===========================
-# Secrets & Certificates
+# Secrets
 # ===========================
 *.pem
 *.key
@@ -71,8 +72,21 @@ Thumbs.db
 *.temp
 
 # ===========================
-# Model Files (if generated)
+# Generated Model Files
 # ===========================
 *.pth
 *.pt
 *.pkl
+
+# ===========================
+# Local Documentation
+# ===========================
+README_forgpt.md
+PROJECT_REPORT.md
+
+# ===========================
+# Local Test Images
+# ===========================
+aadhar_riya.png
+nani_reddy.png
+sobitha_mam.png
